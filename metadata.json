@@ -1,0 +1,8 @@
+{
+  "name": "SmartPark CRPMS",
+  "description": "Car Repair Management System for SmartPark, Rubavu District. Tracks car repairs, services, and payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
